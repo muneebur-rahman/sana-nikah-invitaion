@@ -107,7 +107,7 @@ export default function EnglishInvitation({ onFlipToUrdu }) {
           <div className="family-group">
             <h4 className="family-heading">Awaiting to welcome you:</h4>
             <p className="family-names">
-              Ameenur Rahman, Mobeenur Rahman, Aqueelur Rahman, Waseeur Rahman, Adeebur Rahman, Muneebur Rahman, Ibadur Rahman, Saadur Rahman, Asad Iqbal.
+              Ameenur Rahman, Mobeenur Rahman, Aqueelur Rahman, Waseeur Rahman, Adeebur Rahman, Muneebur Rahman, Ebadur Rahman, Saadur Rahman, Asad Iqbal.
             </p>
           </div>
         </div>
