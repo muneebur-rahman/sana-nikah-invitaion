@@ -1,0 +1,528 @@
+.flip-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 1rem;
+}
+
+.flip-perspective {
+  width: min(100%, 600px);
+  perspective: 2200px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: auto;
+  transform-style: preserve-3d;
+  transition: transform 0.92s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  width: 100%;
+  height: auto;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 6px;
+  padding: 16px;
+  border: 1px solid rgba(197, 199, 204, 0.85);
+}
+
+.card-face.is-active {
+  position: relative;
+  z-index: 2;
+}
+
+.card-face.is-inactive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.card-face.is-settled-hidden {
+  visibility: hidden;
+  max-height: 100%;
+  overflow: hidden;
+}
+
+.card-face-front {
+  transform: rotateY(0deg);
+}
+
+.card-face-back {
+  transform: rotateY(180deg);
+}
+
+.card-double-border {
+  position: relative;
+  border: 1.2px solid var(--silver);
+  outline: 1px solid rgba(184, 202, 219, 0.8);
+  outline-offset: -7px;
+  padding: clamp(2.4rem, 5vw, 3.4rem) clamp(1.35rem, 4.5vw, 2.75rem);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.ic-corner {
+  position: absolute;
+  z-index: 2;
+}
+.ic-tl { top: 3px; left: 3px; }
+.ic-tr { top: 3px; right: 3px; }
+.ic-bl { bottom: 3px; left: 3px; }
+.ic-br { bottom: 3px; right: 3px; }
+
+.card-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card-arch-crest {
+  margin-bottom: 0.4rem;
+}
+
+.arabic-bismillah {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.35rem, 3.4vw, 1.8rem);
+  color: var(--deep-navy);
+  line-height: 1.7;
+  margin-bottom: 0.25rem;
+}
+
+.bismillah-translation {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(0.96rem, 2.2vw, 1.12rem);
+  color: var(--deep-navy-soft);
+  max-width: 390px;
+}
+
+.card-divider {
+  margin: 1rem auto 1.25rem;
+}
+
+.card-divider-sm {
+  margin: 1.05rem auto 0.9rem;
+}
+
+.hosts-names {
+  font-family: var(--font-caps);
+  font-size: clamp(1.05rem, 2.6vw, 1.32rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--deep-navy);
+  margin-bottom: 0.45rem;
+}
+
+.solicit-text {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  color: var(--deep-navy-soft);
+  max-width: 410px;
+  line-height: 1.55;
+}
+
+/* Couple Highlight Block */
+.couple-block {
+  width: 100%;
+  margin: 1.5rem 0 1.25rem;
+  padding: 1.35rem 0.75rem;
+  border-top: 1px solid rgba(197, 199, 204, 0.55);
+  border-bottom: 1px solid rgba(197, 199, 204, 0.55);
+  background: linear-gradient(
+    180deg,
+    rgba(184, 202, 219, 0.08) 0%,
+    rgba(232, 221, 201, 0.14) 50%,
+    rgba(184, 202, 219, 0.08) 100%
+  );
+}
+
+.bride-groom-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-style: italic;
+  font-size: clamp(1.95rem, 5.2vw, 2.75rem);
+  color: var(--deep-navy);
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.person-lineage {
+  margin-top: 0.3rem;
+  font-family: var(--font-display);
+  font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+  color: var(--deep-navy-soft);
+}
+
+.person-address {
+  font-family: var(--font-sans);
+  font-size: clamp(0.68rem, 1.7vw, 0.76rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--silver-dark);
+  margin-top: 0.2rem;
+}
+
+.with-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin: 1rem auto;
+  width: min(80%, 240px);
+}
+
+.with-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--silver), transparent);
+}
+
+.with-word {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--deep-navy-soft);
+  padding: 0 0.25rem;
+}
+
+.insha-allah-badge {
+  margin: 0.2rem 0 0.85rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--deep-navy-soft);
+  letter-spacing: 0.05em;
+}
+
+/* Nikah Ceremony Box */
+.ceremony-box {
+  padding: 0.5rem 0.5rem 0.25rem;
+}
+
+.nikah-heading {
+  font-family: var(--font-caps);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 3.2vw, 1.6rem);
+  letter-spacing: 0.28em;
+  color: var(--deep-navy);
+  margin-bottom: 0.45rem;
+}
+
+.nikah-date {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.18rem, 2.8vw, 1.42rem);
+  color: var(--deep-navy);
+}
+
+.nikah-time {
+  font-family: var(--font-display);
+  font-size: clamp(1.02rem, 2.4vw, 1.18rem);
+  color: var(--deep-navy-soft);
+  margin-top: 0.2rem;
+}
+
+.nikah-masjid {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+  color: var(--deep-navy-soft);
+  margin-top: 0.25rem;
+}
+
+.dinner-line {
+  font-family: var(--font-sans);
+  font-size: clamp(0.72rem, 1.8vw, 0.8rem);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--deep-navy);
+}
+
+.venue-inline-block {
+  margin-top: 0.95rem;
+}
+
+.venue-inline-label {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--powder-blue-deep);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.venue-inline-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2.4vw, 1.22rem);
+  font-weight: 500;
+  color: var(--deep-navy);
+  max-width: 380px;
+}
+
+/* Flip link inside card */
+.card-flip-link {
+  margin-top: 1.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid rgba(184, 202, 219, 0.85);
+  background: rgba(184, 202, 219, 0.14);
+  border-radius: 999px;
+  font-family: var(--font-urdu);
+  font-size: 0.92rem;
+  line-height: 2;
+  letter-spacing: 0;
+  color: var(--deep-navy);
+  cursor: pointer;
+  transition: all 0.28s ease;
+}
+
+.card-flip-link-ur-mode {
+  margin-top: 2rem;
+  padding: 0.35rem 1.4rem;
+  font-family: var(--font-urdu);
+  font-size: 0.96rem;
+  line-height: 2.15;
+  letter-spacing: 0;
+}
+
+.card-flip-link:hover {
+  background: rgba(184, 202, 219, 0.28);
+  border-color: var(--deep-navy);
+}
+
+/* ======================================
+   URDU NASTALIQ RTL INVITATION TYPOGRAPHY
+   ====================================== */
+.urdu-double-border {
+  padding: clamp(2.8rem, 6vw, 3.8rem) clamp(1.5rem, 5vw, 3rem);
+}
+
+.urdu-content {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-family: var(--font-urdu);
+  letter-spacing: 0;
+  font-feature-settings: "liga" 1, "calt" 1, "kern" 1;
+  padding: 0.35rem 0.5rem;
+}
+
+.urdu-content *,
+.urdu-content h2,
+.urdu-content h3,
+.urdu-content p,
+.urdu-content span {
+  letter-spacing: 0;
+  text-transform: none;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.urdu-bismillah {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.45rem, 3.6vw, 1.9rem);
+  line-height: 1.9;
+  margin-bottom: 0.45rem;
+}
+
+.urdu-bismillah-sub {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.95rem, 2.3vw, 1.12rem);
+  line-height: 2.25;
+  color: var(--deep-navy-soft);
+  max-width: 440px;
+}
+
+.urdu-divider {
+  margin: 1.15rem auto 1.35rem;
+}
+
+.urdu-divider-sm {
+  margin: 1.25rem auto 1.1rem;
+}
+
+.urdu-hosts {
+  font-family: var(--font-urdu);
+  font-size: clamp(1.22rem, 3.1vw, 1.48rem);
+  font-weight: 600;
+  line-height: 2.25;
+  color: var(--deep-navy);
+  margin-bottom: 0.35rem;
+}
+
+.urdu-solicit {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.98rem, 2.3vw, 1.12rem);
+  line-height: 2.3;
+  color: var(--deep-navy-soft);
+  max-width: 440px;
+  margin-top: 0.25rem;
+}
+
+.urdu-couple-block {
+  margin: 1.5rem 0 1.3rem;
+  padding: 1.55rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.urdu-person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.urdu-couple-name {
+  font-family: var(--font-urdu);
+  font-size: clamp(1.68rem, 4.4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 2.15;
+  color: var(--deep-navy);
+  padding-block: 0.1rem;
+}
+
+.urdu-lineage {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.96rem, 2.2vw, 1.12rem);
+  line-height: 2.2;
+  color: var(--deep-navy-soft);
+}
+
+.urdu-address {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.9rem, 2vw, 1.04rem);
+  line-height: 2.15;
+  color: var(--silver-dark);
+}
+
+.urdu-with-ornament {
+  margin: 0.9rem auto;
+}
+
+.urdu-with-word {
+  font-family: var(--font-urdu);
+  font-size: 1.12rem;
+  line-height: 2.1;
+  color: var(--deep-navy-soft);
+  padding: 0 0.55rem;
+}
+
+.urdu-insha-allah {
+  font-family: var(--font-urdu);
+  font-size: 1.14rem;
+  line-height: 2.15;
+  color: var(--deep-navy-soft);
+  margin: 0.2rem 0 0.55rem;
+}
+
+.urdu-ceremony-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.5rem 0.35rem;
+}
+
+.urdu-nikah-heading {
+  font-family: var(--font-urdu);
+  font-size: clamp(1.38rem, 3.6vw, 1.72rem);
+  font-weight: 700;
+  line-height: 2.15;
+  color: var(--deep-navy);
+  margin-bottom: 0.2rem;
+}
+
+.urdu-nikah-line {
+  font-family: var(--font-urdu);
+  font-size: clamp(1.02rem, 2.4vw, 1.2rem);
+  line-height: 2.25;
+  color: var(--deep-navy);
+}
+
+.urdu-nikah-masjid {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.95rem, 2.2vw, 1.1rem);
+  line-height: 2.25;
+  color: var(--deep-navy-soft);
+  margin-top: 0.15rem;
+}
+
+.urdu-dinner {
+  font-family: var(--font-urdu);
+  font-size: clamp(0.98rem, 2.3vw, 1.14rem);
+  line-height: 2.25;
+  color: var(--deep-navy);
+  font-weight: 500;
+}
+
+.urdu-venue-block {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.urdu-venue-label {
+  font-family: var(--font-urdu);
+  font-size: 0.96rem;
+  line-height: 2.1;
+  color: var(--powder-blue-deep);
+  display: block;
+}
+
+.urdu-venue-text {
+  font-family: var(--font-urdu);
+  font-size: clamp(1.02rem, 2.4vw, 1.18rem);
+  line-height: 2.25;
+  color: var(--deep-navy);
+  max-width: 420px;
+}
+
+@media (max-width: 520px) {
+  .card-face {
+    padding: 10px;
+  }
+  .card-double-border {
+    padding: 2.2rem 1rem;
+  }
+  .urdu-double-border {
+    padding: 2.75rem 1.05rem;
+  }
+  .urdu-content {
+    padding: 0.2rem 0.25rem;
+  }
+  .ic-corner {
+    width: 68px;
+    height: 68px;
+  }
+}

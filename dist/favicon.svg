@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="navyBg" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#314761" />
+      <stop offset="100%" stop-color="#26384D" />
+    </radialGradient>
+    <linearGradient id="champagneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE3" />
+      <stop offset="50%" stop-color="#E8DDC9" />
+      <stop offset="100%" stop-color="#D4C4A8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Navy Luxury Background -->
+  <rect width="64" height="64" rx="14" fill="url(#navyBg)" />
+
+  <!-- Subtle Champagne Inner Border -->
+  <rect
+    x="4.5"
+    y="4.5"
+    width="55"
+    height="55"
+    rx="10.5"
+    fill="none"
+    stroke="#E8DDC9"
+    stroke-width="1.35"
+    stroke-opacity="0.45"
+  />
+
+  <!-- Z Initial (Intertwined lower-right) -->
+  <path
+    d="M 29.5 25 L 47.5 25 L 29.5 46.5 L 47.5 46.5"
+    fill="none"
+    stroke="url(#champagneGold)"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Z subtle serif tips -->
+  <path
+    d="M 29.5 25 L 29.5 28.2 M 47.5 46.5 L 47.5 43.3"
+    fill="none"
+    stroke="url(#champagneGold)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Navy halo on S crossing for clean intertwined separation -->
+  <path
+    d="M 33.5 19.5 C 31.2 16.5, 23.8 15.8, 19.6 18.7 C 16 21.2, 16.6 26.2, 22.2 28.6 L 28.6 31.2 C 34 33.6, 34.4 39.2, 29.8 42.2 C 25.4 45, 18.6 43.6, 16.5 40.2"
+    fill="none"
+    stroke="#26384D"
+    stroke-width="7.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- S Initial (Intertwined upper-left) -->
+  <path
+    d="M 33.5 19.5 C 31.2 16.5, 23.8 15.8, 19.6 18.7 C 16 21.2, 16.6 26.2, 22.2 28.6 L 28.6 31.2 C 34 33.6, 34.4 39.2, 29.8 42.2 C 25.4 45, 18.6 43.6, 16.5 40.2"
+    fill="none"
+    stroke="url(#champagneGold)"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Tiny Champagne Ampersand/Ornament Accent -->
+  <circle cx="43.5" cy="16.5" r="1.6" fill="#E8DDC9" fill-opacity="0.85" />
+</svg>
