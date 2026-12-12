@@ -1,16 +1,20 @@
 :root {
-  --pearl-white: #FAF9F6;
-  --pearl-warm: #F5F2EB;
-  --powder-blue: #B8CADB;
-  --powder-blue-soft: rgba(184, 202, 219, 0.28);
-  --powder-blue-deep: #8FA7BE;
-  --silver: #C5C7CC;
-  --silver-light: #E2E4E8;
-  --silver-dark: #9398A2;
-  --deep-navy: #26384D;
-  --deep-navy-soft: #3D526B;
-  --champagne: #E8DDC9;
-  --champagne-deep: #D2C2A6;
+  --pearl-white: #FAF7F0;
+  --pearl-warm: #F2ECE0;
+  --ivory-paper: #FBF8F1;
+  --ivory-deep: #EAE1CE;
+  --powder-blue: #B7C8D8;
+  --powder-blue-soft: rgba(183, 200, 216, 0.28);
+  --powder-blue-deep: #859BB2;
+  --blue-grey-rose: #7D93AA;
+  --blue-grey-muted: #9DB0C4;
+  --silver: #C5CAD2;
+  --silver-light: #E4E7EC;
+  --silver-dark: #8E96A3;
+  --deep-navy: #24364A;
+  --deep-navy-soft: #43576E;
+  --champagne: #E8DEC9;
+  --champagne-deep: #D2C3A7;
 
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-caps: 'Cinzel', 'Cormorant Garamond', serif;
@@ -19,12 +23,12 @@
   --font-urdu: 'Noto Nastaliq Urdu', 'Amiri', serif;
 
   --shadow-paper:
-    0 24px 60px -15px rgba(38, 56, 77, 0.14),
-    0 8px 24px -8px rgba(38, 56, 77, 0.08),
-    0 0 1px rgba(38, 56, 77, 0.12);
+    0 26px 64px -16px rgba(36, 54, 74, 0.16),
+    0 10px 26px -8px rgba(36, 54, 74, 0.08),
+    0 0 1px rgba(36, 54, 74, 0.14);
   --shadow-soft:
-    0 12px 32px -10px rgba(38, 56, 77, 0.1),
-    0 2px 8px rgba(38, 56, 77, 0.05);
+    0 12px 32px -10px rgba(36, 54, 74, 0.11),
+    0 2px 8px rgba(36, 54, 74, 0.05);
 }
 
 *,
@@ -52,32 +56,38 @@ body {
   position: relative;
 }
 
-/* Luxury cotton-rag background ambience & subtle geometric lattice */
+/* Vintage cream cotton-rag paper backdrop with soft blue-grey atmosphere */
 .luxury-backdrop {
   position: fixed;
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(circle at 18% 15%, rgba(184, 202, 219, 0.25) 0%, transparent 48%),
-    radial-gradient(circle at 82% 80%, rgba(232, 221, 201, 0.42) 0%, transparent 52%),
-    radial-gradient(circle at 50% 50%, #FAF9F6 0%, #F3EFE7 100%);
+    radial-gradient(ellipse at 14% 16%, rgba(183, 200, 216, 0.34) 0%, transparent 48%),
+    radial-gradient(ellipse at 86% 20%, rgba(183, 200, 216, 0.24) 0%, transparent 44%),
+    radial-gradient(ellipse at 82% 84%, rgba(232, 222, 201, 0.45) 0%, transparent 52%),
+    radial-gradient(ellipse at 16% 82%, rgba(183, 200, 216, 0.24) 0%, transparent 48%),
+    radial-gradient(circle at 50% 48%, #FCF9F3 0%, #F4EEE2 58%, #ECE3D2 100%);
 }
 
+/* Fine cotton paper fiber & grain overlay */
 .paper-grain-overlay {
   position: fixed;
   inset: 0;
   z-index: 90;
   pointer-events: none;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.048;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
-/* Cotton stationery card texture */
+/* Handcrafted vintage ivory cotton stationery card texture */
 .cotton-card {
   background:
-    linear-gradient(155deg, rgba(255, 255, 255, 0.72) 0%, rgba(250, 249, 246, 0.94) 52%, rgba(232, 221, 201, 0.24) 100%),
-    var(--pearl-white);
-  box-shadow: var(--shadow-paper);
+    radial-gradient(circle at 50% 24%, rgba(255, 255, 255, 0.82) 0%, rgba(251, 248, 241, 0.45) 55%, rgba(234, 225, 206, 0.42) 100%),
+    linear-gradient(155deg, #FDFBF7 0%, #F8F3E8 52%, #EFE7D7 100%);
+  box-shadow:
+    var(--shadow-paper),
+    inset 0 0 42px rgba(210, 195, 167, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
   position: relative;
 }
 
@@ -86,9 +96,26 @@ body {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.04;
+  opacity: 0.065;
   border-radius: inherit;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)'/%3E%3C/svg%3E");
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      0deg,
+      rgba(142, 150, 163, 0.06) 0px,
+      rgba(142, 150, 163, 0.06) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+}
+
+.cotton-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.65);
 }
 
 /* Shared button styling */
@@ -97,9 +124,9 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  padding: 0.8rem 1.75rem;
+  padding: 0.82rem 1.8rem;
   border: 1px solid var(--silver-dark);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(232, 221, 201, 0.35) 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(232, 222, 201, 0.36) 100%);
   color: var(--deep-navy);
   font-family: var(--font-sans);
   font-size: 0.75rem;
@@ -113,14 +140,14 @@ body {
     box-shadow 0.3s ease,
     border-color 0.3s ease,
     background-color 0.3s ease;
-  box-shadow: 0 4px 14px rgba(38, 56, 77, 0.07);
+  box-shadow: 0 4px 14px rgba(36, 54, 74, 0.08);
 }
 
 .luxury-btn:hover {
   transform: translateY(-2px);
   border-color: var(--deep-navy);
-  box-shadow: 0 10px 24px rgba(38, 56, 77, 0.13);
-  background: linear-gradient(180deg, #FFFFFF 0%, rgba(184, 202, 219, 0.25) 100%);
+  box-shadow: 0 10px 24px rgba(36, 54, 74, 0.14);
+  background: linear-gradient(180deg, #FFFFFF 0%, rgba(183, 200, 216, 0.28) 100%);
 }
 
 .luxury-btn:active {
@@ -128,13 +155,16 @@ body {
 }
 
 .luxury-btn-navy {
-  background: linear-gradient(160deg, #2D425A 0%, #26384D 100%);
+  background: linear-gradient(160deg, #2E445E 0%, #24364A 100%);
   color: var(--pearl-white);
-  border-color: var(--deep-navy);
+  border-color: rgba(197, 202, 210, 0.55);
+  box-shadow:
+    0 8px 22px rgba(36, 54, 74, 0.2),
+    inset 0 1px 0 rgba(228, 231, 236, 0.25);
 }
 
 .luxury-btn-navy:hover {
-  background: linear-gradient(160deg, #354D69 0%, #26384D 100%);
+  background: linear-gradient(160deg, #375170 0%, #24364A 100%);
   color: var(--pearl-white);
   border-color: var(--powder-blue);
 }

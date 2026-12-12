@@ -43,13 +43,14 @@ export default function InvitationFlipCard({ language, onToggleLanguage }) {
             lang="en"
           >
             <div className="card-double-border">
-              <FloralCorner position="top-left" size={96} className="ic-corner ic-tl" />
-              <FloralCorner position="top-right" size={96} className="ic-corner ic-tr" />
-              <FloralCorner position="bottom-left" size={96} className="ic-corner ic-bl" />
-              <FloralCorner position="bottom-right" size={96} className="ic-corner ic-br" />
+              <div className="card-silver-inner-frame" aria-hidden="true" />
+              <FloralCorner position="top-left" size={112} className="ic-corner ic-tl" />
+              <FloralCorner position="top-right" size={112} className="ic-corner ic-tr" />
+              <FloralCorner position="bottom-left" size={112} className="ic-corner ic-bl" />
+              <FloralCorner position="bottom-right" size={112} className="ic-corner ic-br" />
 
               <div className="card-watermark" aria-hidden="true">
-                <IslamicMedallion size={240} opacity={0.14} />
+                <IslamicMedallion size={240} opacity={0.11} />
               </div>
 
               <div className="card-content">
@@ -138,13 +139,14 @@ export default function InvitationFlipCard({ language, onToggleLanguage }) {
             dir="rtl"
           >
             <div className="card-double-border urdu-double-border">
-              <FloralCorner position="top-left" size={96} className="ic-corner ic-tl" />
-              <FloralCorner position="top-right" size={96} className="ic-corner ic-tr" />
-              <FloralCorner position="bottom-left" size={96} className="ic-corner ic-bl" />
-              <FloralCorner position="bottom-right" size={96} className="ic-corner ic-br" />
+              <div className="card-silver-inner-frame" aria-hidden="true" />
+              <FloralCorner position="top-left" size={112} className="ic-corner ic-tl" />
+              <FloralCorner position="top-right" size={112} className="ic-corner ic-tr" />
+              <FloralCorner position="bottom-left" size={112} className="ic-corner ic-bl" />
+              <FloralCorner position="bottom-right" size={112} className="ic-corner ic-br" />
 
               <div className="card-watermark" aria-hidden="true">
-                <IslamicMedallion size={240} opacity={0.14} />
+                <IslamicMedallion size={240} opacity={0.11} />
               </div>
 
               <div className="card-content urdu-content">

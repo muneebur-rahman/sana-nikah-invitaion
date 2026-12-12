@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { OrnamentalDivider } from './Ornaments';
+import { FloralCorner, OrnamentalDivider } from './Ornaments';
 
 // Friday, 25th December 2026 at 6:00 PM IST (After Namaz-e-Maghrib)
 const NIKAH_TARGET_MS = new Date('2026-12-25T18:00:00+05:30').getTime();
@@ -55,6 +55,10 @@ export default function CountdownSection({ language = 'en' }) {
       >
         <div className="detail-card cotton-card">
           <div className="detail-inner-border urdu-detail-border">
+            <FloralCorner position="top-left" size={74} className="detail-corner dc-tl" />
+            <FloralCorner position="top-right" size={74} className="detail-corner dc-tr" />
+            <FloralCorner position="bottom-left" size={74} className="detail-corner dc-bl" />
+            <FloralCorner position="bottom-right" size={74} className="detail-corner dc-br" />
             <p className="section-eyebrow urdu-eyebrow">ہر لمحہ مسرت کے قریب</p>
             <h2 id="countdown-heading-ur" className="section-heading urdu-section-heading">
               نکاح میں باقی وقت
@@ -90,6 +94,10 @@ export default function CountdownSection({ language = 'en' }) {
     <section className="detail-section" aria-labelledby="countdown-heading">
       <div className="detail-card cotton-card">
         <div className="detail-inner-border">
+          <FloralCorner position="top-left" size={74} className="detail-corner dc-tl" />
+          <FloralCorner position="top-right" size={74} className="detail-corner dc-tr" />
+          <FloralCorner position="bottom-left" size={74} className="detail-corner dc-bl" />
+          <FloralCorner position="bottom-right" size={74} className="detail-corner dc-br" />
           <p className="section-eyebrow">Counting Every Moment</p>
           <h2 id="countdown-heading" className="section-heading">
             Countdown to Nikah

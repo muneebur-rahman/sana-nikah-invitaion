@@ -4,6 +4,7 @@ import FamilySection from './FamilySection';
 import CountdownSection from './CountdownSection';
 import VenueSection from './VenueSection';
 import Footer from './Footer';
+import { FloralCorner, SideRoseGarland, SymmetricalRoseSwag } from './Ornaments';
 import './MainInvitation.css';
 
 export default function MainInvitation({
@@ -34,6 +35,18 @@ export default function MainInvitation({
 
   return (
     <div className="main-invitation-page animate-soft-rise">
+      {/* Cream Textured Paper & Symmetrical Muted Blue-Grey Rose Backdrop */}
+      <div className="invitation-paper-stage" aria-hidden="true">
+        <div className="paper-silver-frame" />
+        <div className="paper-silver-frame-inner" />
+        <FloralCorner position="top-left" size={142} className="bg-floral-corner bg-fc-tl" />
+        <FloralCorner position="top-right" size={142} className="bg-floral-corner bg-fc-tr" />
+        <FloralCorner position="bottom-left" size={142} className="bg-floral-corner bg-fc-bl" />
+        <FloralCorner position="bottom-right" size={142} className="bg-floral-corner bg-fc-br" />
+        <SideRoseGarland side="left" className="bg-side-garland bg-side-left" />
+        <SideRoseGarland side="right" className="bg-side-garland bg-side-right" />
+      </div>
+
       {/* Top Sticky Stationery Control Bar */}
       <header className="top-nav-bar">
         <nav className="top-nav-inner" aria-label="Invitation controls">
@@ -144,6 +157,8 @@ export default function MainInvitation({
 
       {/* Main Content Flow */}
       <main className="invitation-main-flow">
+        <SymmetricalRoseSwag maxWidth={350} className="flow-rose-swag flow-top-swag" />
+
         <InvitationFlipCard
           language={language}
           onToggleLanguage={handleLanguageChange}
@@ -154,6 +169,8 @@ export default function MainInvitation({
         <CountdownSection language={language} />
 
         <VenueSection language={language} />
+
+        <SymmetricalRoseSwag maxWidth={300} flipped className="flow-rose-swag flow-bottom-swag" />
       </main>
 
       <Footer language={language} />

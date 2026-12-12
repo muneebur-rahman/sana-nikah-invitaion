@@ -1,4 +1,4 @@
-import { IslamicMedallion, OrnamentalDivider } from './Ornaments';
+import { FloralCorner, MedallionCrest, OrnamentalDivider } from './Ornaments';
 
 export default function FamilySection({ language = 'en' }) {
   const isUrdu = language === 'ur';
@@ -13,7 +13,11 @@ export default function FamilySection({ language = 'en' }) {
       >
         <div className="detail-card cotton-card">
           <div className="detail-inner-border urdu-detail-border">
-            <IslamicMedallion size={40} opacity={0.8} />
+            <FloralCorner position="top-left" size={76} className="detail-corner dc-tl" />
+            <FloralCorner position="top-right" size={76} className="detail-corner dc-tr" />
+            <FloralCorner position="bottom-left" size={76} className="detail-corner dc-bl" />
+            <FloralCorner position="bottom-right" size={76} className="detail-corner dc-br" />
+            <MedallionCrest medallionSize={46} maxWidth={250} opacity={0.92} />
             <p className="section-eyebrow urdu-eyebrow">خلوص و محبت کے ساتھ</p>
             <h2 id="family-heading-ur" className="section-heading urdu-section-heading">
               خاندانی بزرگ و احباب
@@ -63,7 +67,11 @@ export default function FamilySection({ language = 'en' }) {
     <section className="detail-section" aria-labelledby="family-heading">
       <div className="detail-card cotton-card">
         <div className="detail-inner-border">
-          <IslamicMedallion size={40} opacity={0.8} />
+          <FloralCorner position="top-left" size={76} className="detail-corner dc-tl" />
+          <FloralCorner position="top-right" size={76} className="detail-corner dc-tr" />
+          <FloralCorner position="bottom-left" size={76} className="detail-corner dc-bl" />
+          <FloralCorner position="bottom-right" size={76} className="detail-corner dc-br" />
+          <MedallionCrest medallionSize={46} maxWidth={250} opacity={0.92} />
           <p className="section-eyebrow">With Warmth &amp; Gratitude</p>
           <h2 id="family-heading" className="section-heading">
             Family Blessings

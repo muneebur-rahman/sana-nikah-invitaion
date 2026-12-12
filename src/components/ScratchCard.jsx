@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState, useCallback } from 'react';
-import { FloralCorner, IslamicMedallion, OrnamentalDivider } from './Ornaments';
+import { FloralCorner, MedallionCrest, OrnamentalDivider } from './Ornaments';
 import './ScratchCard.css';
 
 const AUTO_REVEAL_THRESHOLD = 50;
@@ -291,10 +291,11 @@ export default function ScratchCard({ onComplete, onFirstInteract }) {
 
       <div className="scratch-card-outer cotton-card animate-soft-rise">
         <div className="scratch-double-border">
-          <FloralCorner position="top-left" size={78} className="sc-corner sc-tl" />
-          <FloralCorner position="top-right" size={78} className="sc-corner sc-tr" />
-          <FloralCorner position="bottom-left" size={78} className="sc-corner sc-bl" />
-          <FloralCorner position="bottom-right" size={78} className="sc-corner sc-br" />
+          <div className="sc-silver-inner-frame" aria-hidden="true" />
+          <FloralCorner position="top-left" size={92} className="sc-corner sc-tl" />
+          <FloralCorner position="top-right" size={92} className="sc-corner sc-tr" />
+          <FloralCorner position="bottom-left" size={92} className="sc-corner sc-bl" />
+          <FloralCorner position="bottom-right" size={92} className="sc-corner sc-br" />
 
           {/* Interactive Scratch Surface Area */}
           <div
@@ -303,7 +304,12 @@ export default function ScratchCard({ onComplete, onFirstInteract }) {
           >
             {/* Hidden Date Underneath */}
             <div className="scratch-hidden-content" aria-live="polite">
-              <IslamicMedallion size={42} opacity={0.8} />
+              <MedallionCrest
+                medallionSize={52}
+                maxWidth={290}
+                opacity={0.94}
+                className="sc-medallion-crest"
+              />
               <p className="revealed-eyebrow">Save The Blessed Date</p>
               <div className="revealed-date">25 DECEMBER 2026</div>
               <OrnamentalDivider maxWidth={180} />

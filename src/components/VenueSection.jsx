@@ -1,5 +1,5 @@
 import React from 'react';
-import { OrnamentalDivider } from './Ornaments';
+import { FloralCorner, OrnamentalDivider } from './Ornaments';
 
 const MAPS_URL =
   'https://www.google.com/maps/search/?api=1&query=Paradise+Celebration+Lawn+Kalamna+Road+Kamptee';
@@ -17,6 +17,10 @@ export default function VenueSection({ language = 'en' }) {
       >
         <div className="detail-card cotton-card">
           <div className="detail-inner-border urdu-detail-border">
+            <FloralCorner position="top-left" size={74} className="detail-corner dc-tl" />
+            <FloralCorner position="top-right" size={74} className="detail-corner dc-tr" />
+            <FloralCorner position="bottom-left" size={74} className="detail-corner dc-bl" />
+            <FloralCorner position="bottom-right" size={74} className="detail-corner dc-br" />
             <p className="section-eyebrow urdu-eyebrow">تقریب و ضیافت</p>
             <h2 id="venue-heading-ur" className="section-heading urdu-section-heading">
               مقام اور راستہ
@@ -79,6 +83,10 @@ export default function VenueSection({ language = 'en' }) {
     <section className="detail-section" aria-labelledby="venue-heading">
       <div className="detail-card cotton-card">
         <div className="detail-inner-border">
+          <FloralCorner position="top-left" size={74} className="detail-corner dc-tl" />
+          <FloralCorner position="top-right" size={74} className="detail-corner dc-tr" />
+          <FloralCorner position="bottom-left" size={74} className="detail-corner dc-bl" />
+          <FloralCorner position="bottom-right" size={74} className="detail-corner dc-br" />
           <p className="section-eyebrow">Ceremony &amp; Celebration</p>
           <h2 id="venue-heading" className="section-heading">
             Venue &amp; Directions
