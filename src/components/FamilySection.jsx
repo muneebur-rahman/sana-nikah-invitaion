@@ -38,7 +38,7 @@ export default function FamilySection({ language = 'en' }) {
               <div className="family-separator" aria-hidden="true" />
 
               <div className="family-group">
-                <h3 className="family-label urdu-family-label">نیک تمناؤں کے ساتھ</h3>
+                <h3 className="family-label urdu-family-label">المنتظرین</h3>
                 <p className="family-names urdu-family-names">
                   محسن الرحمٰن، وسیم الرحمٰن
                 </p>
@@ -50,7 +50,7 @@ export default function FamilySection({ language = 'en' }) {
               <div className="family-separator" aria-hidden="true" />
 
               <div className="family-group">
-                <h3 className="family-label urdu-family-label">چشمِ براہ و منتظرِ استقبال</h3>
+                <h3 className="family-label urdu-family-label">چشمِ براہ </h3>
                 <p className="family-names family-names-wide urdu-family-names">
                   امین الرحمٰن، مبین الرحمٰن، عقیل الرحمٰن، وسیع الرحمٰن، ادیب الرحمٰن،
                   منیب الرحمٰن، عباد الرحمٰن، سعد الرحمٰن، اسد اقبال۔

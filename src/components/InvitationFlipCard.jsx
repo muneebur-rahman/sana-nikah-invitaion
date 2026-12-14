@@ -183,7 +183,7 @@ export default function InvitationFlipCard({ language, onToggleLanguage }) {
                   </div>
 
                   <div className="person-highlight urdu-person">
-                    <h2 className="urdu-couple-name">محمد زہیب زمان</h2>
+                    <h2 className="urdu-couple-name">محمد ضہیب زمان</h2>
                     <p className="urdu-lineage">بن ساجد زمان صاحب، سید نگر، کامٹی</p>
                   </div>
                 </div>
